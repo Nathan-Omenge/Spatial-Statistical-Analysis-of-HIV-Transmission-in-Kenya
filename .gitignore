@@ -1,0 +1,59 @@
+# R specific
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.rda
+.rds
+*.Rproj
+
+# R Studio
+.Rproj.user/
+
+# Data files (if sensitive)
+*.csv
+*.xlsx
+*.xls
+*.dbf
+*.shp
+*.shx
+
+# Output files
+*.png
+*.pdf
+*.jpg
+*.jpeg
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cache
+cache/
+*_cache/
+
+# Backup files
+*.bak
+*.backup
+
+# Compiled files
+*.o
+*.so
+*.dll
