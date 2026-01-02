@@ -106,9 +106,5 @@ library(ggplot2)      # Advanced plotting
 ## Author
 
 **Nathan Orang'o**  
-Statistical Modelling Assignment 2  
-December 1, 2025
 
-## License
 
-This project is for academic purposes as part of a statistical modeling course.
